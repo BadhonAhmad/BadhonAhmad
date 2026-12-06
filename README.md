@@ -265,13 +265,6 @@ focus       : Backend · Full-Stack · AI/ML
 
 ---
 
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=BadhonAhmad&theme=radical&no-frame=true&row=1&column=7" width="100%"/>
-</div>
-
----
 
 ## 🏅 Competitive Programming
 
