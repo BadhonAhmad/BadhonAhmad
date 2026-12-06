@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Animated Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Nobel%20Ahmad%20Badhon&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Aspiring%20Software%20Engineer%20%7C%20Dedicated%20Problem%20Solver&descAlignY=51&descAlign=50"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Nobel%20Ahmad%20Badhon&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Associate%20Backend%20Engineer%20%7C%20Monstarlab%2C%20Bangladesh&descAlignY=51&descAlign=50"/>
 
 <!-- Typing SVG Animation -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&multiline=false&repeat=true&width=600&height=45&lines=Aspiring+Software+Engineer+%F0%9F%9A%80;Dedicated+Problem+Solver+%F0%9F%A7%A0;Lifelong+Learner+%26+Tech+Explorer+%F0%9F%93%9A;Backend+Engineer+%7C+Java+%26+Spring+Boot+%E2%98%95;AI+%2F+ML+Enthusiast+%F0%9F%A4%96;Competitive+Programmer+%F0%9F%8F%86" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&multiline=false&repeat=true&width=600&height=45&lines=Associate+Backend+Engineer+@+Monstarlab+%F0%9F%9A%80;Dedicated+Problem+Solver+%F0%9F%A7%A0;Lifelong+Learner+%26+Tech+Explorer+%F0%9F%93%9A;Backend+Engineer+%7C+Node.js+%26+NestJS+%E2%9A%99%EF%B8%8F;AI+%2F+ML+Enthusiast+%F0%9F%A4%96;Competitive+Programmer+%F0%9F%8F%86" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -23,15 +23,18 @@
 
 ```yaml
 name        : Nobel Ahmad Badhon
-location    : Sylhet, Bangladesh 🇧🇩
+role        : Associate Backend Engineer @ Monstarlab
+location    : Dhaka, Bangladesh 🇧🇩
 education   : B.Sc. CSE @ SUST (Graduate)
+main_stack  : Node.js · NestJS · TypeScript · Next.js · React · PostgreSQL · Docker · Laravel
 focus       : Backend · Full-Stack · AI/ML
 available   : Open to Internships & Opportunities
 ```
 
 - 🎓 **CSE Graduate** From **Shahjalal University of Science and Technology**
-- 💻 Strong in **Backend Development** with **Java/Spring Boot, Node.js, Express, MongoDB, MySQL**
-- ⚡ Experienced in **Frontend** with **Next.js, TypeScript, Tailwind CSS**
+- 💼 **Associate Backend Engineer** at **Monstarlab**, Bangladesh
+- 💻 Strong in **Backend Development** with **Node.js, NestJS, TypeScript, PostgreSQL, Docker, Laravel** (also Java/Spring Boot, Express, MongoDB, MySQL)
+- ⚡ Experienced in **Frontend** with **Next.js, React, TypeScript, Tailwind CSS**
 - 🤖 Passionate about **AI/ML** — NLP, Computer Vision, LLMs in EdTech
 - 🏆 **Competitive Programmer** — 2000+ problems solved across platforms
   - Codeforces **Max 1260** (Pupil) · CodeChef **Max 1505** (2★) · AtCoder **332**
@@ -57,9 +60,7 @@ available   : Open to Internships & Opportunities
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D"/>
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white"/>
   <img src="https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white"/>
 </p>
 
@@ -69,20 +70,27 @@ available   : Open to Internships & Opportunities
   <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white"/>
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring&logoColor=white"/>
   <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white"/>
   <img src="https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white"/>
   <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white"/>
   <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white"/>
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white"/>
 </p>
 
 ### 📱 App Development
 <p align="left">
   <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white"/>
   <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white"/>
+</p>
+
+### 🤖 AI Tools
+<p align="left">
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
 </p>
 
 ### 🔧 Tools & Platforms
@@ -93,7 +101,6 @@ available   : Open to Internships & Opportunities
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
   <img src="https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=OpenCV&logoColor=white"/>
   <img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white"/>
 </p>
@@ -133,35 +140,6 @@ available   : Open to Internships & Opportunities
       </div>
     </td>
     <td width="50%">
-      <h3 align="center">🌾 Agribazaar</h3>
-      <div align="center">
-        <a href="https://github.com/md-abdullah-92/sust_unknowns_agribazaar">
-          <img src="https://github-readme-stats.vercel.app/api/pin/?username=md-abdullah-92&repo=sust_unknowns_agribazaar&theme=radical&hide_border=true" width="100%"/>
-        </a>
-        <p>
-          <img src="https://img.shields.io/badge/🏅_JavaFest--2024_Project-2CA5E0?style=flat-square"/>
-        </p>
-        <p>
-          <strong>AI-Powered Agri-Marketplace</strong><br/>
-          Crop recommendations · OTP-verified transactions · Real-time communication · Stripe payments
-        </p>
-        <p>
-          <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring"/>
-          <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs"/>
-          <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb"/>
-          <img src="https://img.shields.io/badge/Azure_OpenAI-0089D6?style=flat-square&logo=microsoft-azure"/>
-          <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe"/>
-        </p>
-        <p>
-          <a href="https://github.com/md-abdullah-92/sust_unknowns_agribazaar">
-            <img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github"/>
-          </a>
-        </p>
-      </div>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
       <h3 align="center">📘 EduVerse</h3>
       <div align="center">
         <a href="https://github.com/md-abdullah-92/Eduverse">
@@ -184,6 +162,8 @@ available   : Open to Internships & Opportunities
         </p>
       </div>
     </td>
+  </tr>
+  <tr>
     <td width="50%">
       <h3 align="center">🏥 SmartPrescription</h3>
       <div align="center">
@@ -213,8 +193,6 @@ available   : Open to Internships & Opportunities
         </p>
       </div>
     </td>
-  </tr>
-  <tr>
     <td width="50%">
       <h3 align="center">💰 FinManagement</h3>
       <div align="center">
@@ -241,6 +219,8 @@ available   : Open to Internships & Opportunities
         </p>
       </div>
     </td>
+  </tr>
+  <tr>
     <td width="50%">
       <h3 align="center">🔗 SnapLink</h3>
       <div align="center">
@@ -268,11 +248,10 @@ available   : Open to Internships & Opportunities
         </p>
       </div>
     </td>
+    <td width="50%"></td>
   </tr>
 </table>
 ---
-        
-  
 
 ## 📊 GitHub Stats
 
