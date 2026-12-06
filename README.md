@@ -28,7 +28,6 @@ location    : Dhaka, Bangladesh 🇧🇩
 education   : B.Sc. CSE @ SUST (Graduate)
 main_stack  : Node.js · NestJS · TypeScript · Next.js · React · PostgreSQL · Docker · Laravel
 focus       : Backend · Full-Stack · AI/ML
-available   : Open to Internships & Opportunities
 ```
 
 - 🎓 **CSE Graduate** From **Shahjalal University of Science and Technology**
